@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Example</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <!-- used for full width. You can also use .container for a responsive fixed width container. -->
+        <div class="row"> <!-- row is used to create a horizontal group of columns -->
+            <!-- Creating equal width grid columns -->
+            <div class="col bg-info">Grid 1</div>
+            <div class="col">Grid 2</div>
+            <div class="col bg-success">Grid 3</div>
+        </div>
+    </div>
+    <!--Example 2: Specific column widths-->
+    <div class="container-fluid mt-3">
+        <!-- 'mt-3'adds margin-top spacing-->
+       <div class="row">
+        <!--'col-8' takes 8 parts out of 12 -->
+           <div class="col-8 bg-warning">Grid 1</div>
+            <!-- 'col-4' takes 4 parts out of 12 -->
+           <div class="col-4 bg-danger">Grid 2</div>
+       </div>
+   </div>
+     <!-- Example 3: Breakpoints (Responsive Columns) -->
+   <div class="container-fluid mt-3">
+       <div class="row">
+        <!-- 'col-md-4' means: 
+                 On medium (md) screens and above → each takes 4 columns (3 equal)
+                 On smaller screens → each becomes full width automatically -->
+           <div class="col-md-4 bg-info"> Grid 1</div>
+           <div class="col-md-4"> Grid 2</div>
+           <div class="col-md-4 bg-warning"> Grid 3</div>
+       </div>
+   </div>
+     <!-- Example 4: Mix and Match (Different Column Sizes) -->
+   <div class="container-fluid mt-3">
+       <div class="row">
+        <!-- You can mix automatic and specific column sizes -->
+            <!-- 'col' adjusts automatically, 'col-md-*' defines width for medium screens and up -->
+           <div class="col col-md-2 bg-info"> Grid 1</div><!-- 2 parts out of 12 -->
+           <div class="col col-md-3"> Grid 2</div><!-- 3 parts out of 12 -->
+           <div class="col col-md-7 bg-warning"> Grid 3</div> <!-- 7 parts out of 12 -->
+       </div>
+   </div>
+</body>
+
+</html>
